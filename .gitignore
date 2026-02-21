@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Local credentials
+google-ads.yaml
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

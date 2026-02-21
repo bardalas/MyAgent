@@ -1,0 +1,6 @@
+developer_token: "PASTE_DEVELOPER_TOKEN"
+client_id: "PASTE_CLIENT_ID.apps.googleusercontent.com"
+client_secret: "PASTE_CLIENT_SECRET"
+refresh_token: "PASTE_REFRESH_TOKEN"
+login_customer_id: "1234567890"   # אם אתה מנהל MCC; אם לא - אפשר למחוק
+use_proto_plus: True
